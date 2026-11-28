@@ -202,7 +202,13 @@ class Orchestra:
         if self.style not in ('arena-rock', 'march'):
             return self.groove_rhythm()
         fanfare = self.score['id'] == 'the-final-countdown'
+        replies = self.score.get('rhythmic_replies', [])
         for beat in range(int(self.beats)):
+            if beat in replies:
+                source = ('kanonen', 'blota', 'snabbisen')[replies.index(beat) % 3]
+                audio = natural_hit(self.bank, source, .18, rate=1.0)
+                self.add('march-reply', source, beat, audio, .58)
+                continue
             if fanfare:
                 if beat % 4 in (0, 2):
                     self.add('kick', 'kanonen', beat, natural_hit(self.bank, 'kanonen', .16, rate=.72), .45, -.10)
@@ -555,7 +561,7 @@ def main():
         report = validate(args.ffmpeg, path, orchestra, scale)
         additions[score['id']] = dict(id=score['id'], title=score['title'], bpm=score['bpm'],
             meter=score['meter'], melody=score['title']+' — '+score['composer'],
-            composition_rights='Copyrighted composition; CC0 applies only to the source fart recordings',
+            composition_rights=score.get('composition_rights', 'Copyrighted composition; CC0 applies only to the source fart recordings'),
             file='audio/songs/'+path.name,
             arrangement=('Arena-rock fart fanfare with sustained recorded-fart lead, octave brass, galloping bass, chord replies, wet rock backbeat, short puffs, phrase fills and comic finale' if score['id'] == 'the-final-countdown' else score.get('style', 'march')+' fart orchestra with tuned lead, bass, chord replies, a distinct rhythmic groove, short recorded attacks, phrase fills and a comic ending'),
             source_notation=score['source_notes'], references=score['references'],

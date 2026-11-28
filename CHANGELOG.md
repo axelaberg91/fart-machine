@@ -1,5 +1,9 @@
 # Hugo och Hermans pruttmaskin
 
+## 5.4.0
+
+- Added Erika as a recorded-fart march with three-beat replies and offline playback.
+
 ## 5.3.2 - Små stoppknappar och mer melodi
 
 - Reset the mobile music stop badge's bottom offset, preventing it from

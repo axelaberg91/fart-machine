@@ -76,6 +76,10 @@ const expectedSongs = [
   {
     "id": "through-the-fire-and-flames",
     "name": "Through the Fire and Farts"
+  },
+  {
+    "id": "erika",
+    "name": "Erika"
   }
 ];
 const expectedSongIds = expectedSongs.map(song => song.id);
@@ -91,7 +95,8 @@ const expectedCaptions = {
   "the-final-countdown": "Europrutt",
   "imperial-march": "John Windliams",
   "seven-nation-army": "The Brown Stripes",
-  "through-the-fire-and-flames": "DragonFjärt"
+  "through-the-fire-and-flames": "DragonFjärt",
+  "erika": "Herms Niel"
 };
 const errors = [];
 const reports = [];
@@ -153,7 +158,7 @@ async function playAndWait(page, selector) {
 async function waitForSongIllustrations(page) {
   await page.waitForFunction(() => {
     const icons = [...document.querySelectorAll('#songs .song-icon')];
-    return icons.length === 12 && icons.every(icon => {
+    return icons.length === 13 && icons.every(icon => {
       const box = icon.getBBox();
       return box.width > 0 && box.height > 0;
     });
@@ -165,7 +170,7 @@ async function main() {
   for (const name of ['app-v4.4.js', 'sw.js']) new vm.Script(fs.readFileSync(path.join(root, name), 'utf8'), { filename: name });
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.match(html, /app-v4\.4\.js/);
-  assert.match(html, /Version 5\.3\.2/);
+  assert.match(html, /Version 5\.4\.0/);
   console.log('PASS syntax and version references');
 
   const server = http.createServer((request, response) => {
@@ -187,7 +192,7 @@ async function main() {
     const pageErrors = [];
     page.on('pageerror', error => pageErrors.push(error.message));
     await page.goto(url);
-    await page.waitForFunction(() => document.querySelectorAll('#songs button[data-song]').length === 12);
+    await page.waitForFunction(() => document.querySelectorAll('#songs button[data-song]').length === 13);
     const songs = await page.locator(songSelector).evaluateAll(buttons => buttons.map(button => ({ id: button.dataset.song, name: button.querySelector('.name').textContent })));
     const pads = await page.locator(padSelector).evaluateAll(buttons => buttons.map(button => button.dataset.sound));
     const playbackSongs = designOnly ? [] : songs;
@@ -202,9 +207,9 @@ async function main() {
       assert.equal(await page.locator('[data-song="' + song.id + '"] small').textContent(), expectedCaptions[song.id], 'stopping restores the artist/origin');
     }
 
-    await check('twelve requested songs in order expose artist/origin captions and nine original pads', async () => {
-      assert.equal(songs.length, 12);
-      assert.equal(new Set(songs.map(song => song.id)).size, 12);
+    await check('thirteen requested songs in order expose artist/origin captions and nine original pads', async () => {
+      assert.equal(songs.length, 13);
+      assert.equal(new Set(songs.map(song => song.id)).size, 13);
       assert.deepEqual(songs, expectedSongs);
       assert.equal(pads.length, 9);
       for (const song of songs) {
@@ -215,7 +220,7 @@ async function main() {
       }
     }, true, true);
 
-    await check('all twelve custom song illustrations resolve to distinct visible SVG symbols', async () => {
+    await check('all thirteen custom song illustrations resolve to distinct visible SVG symbols', async () => {
       await waitForSongIllustrations(page);
       const icons = await page.locator(songSelector).evaluateAll(buttons => buttons.map(button => {
         const icon = button.querySelector('.song-icon');
@@ -229,7 +234,7 @@ async function main() {
         assert.equal(icon.visible, true, icon.id + ' illustration is visible');
         assert.ok(icon.width >= 32 && icon.height >= 32, icon.id + ' illustration has a usable visible size');
       }
-      assert.equal(new Set(icons.map(icon => icon.href)).size, 12, 'all twelve illustrations are distinct');
+      assert.equal(new Set(icons.map(icon => icon.href)).size, 13, 'all thirteen illustrations are distinct');
       const spriteIds = await page.evaluate(async () => {
         const response = await fetch('./song-icons.svg');
         if (!response.ok) throw new Error('Illustration sprite could not load');
@@ -240,7 +245,7 @@ async function main() {
       assert.deepEqual(spriteIds.sort(), [...expectedSongIds].sort(), 'the sprite contains every song illustration');
     }, true, true);
 
-    await check(replacementOnly ? 'all twelve songs decode and start native playback synchronously from a trusted click' : 'all twenty-one recordings decode and start native playback synchronously from a trusted click', async () => {
+    await check(replacementOnly ? 'all thirteen songs decode and start native playback synchronously from a trusted click' : 'all twenty-two recordings decode and start native playback synchronously from a trusted click', async () => {
       for (const song of playbackSongs) await playSong(song);
       for (const id of playbackPads) { await playAndWait(page, '#grid [data-sound="' + id + '"]'); await stop(page); }
       assert.deepEqual(await page.evaluate(() => window.__mediaTest.webAudio), []);
@@ -359,12 +364,12 @@ async function main() {
       assert.equal(await page.locator(songSelector + '[aria-pressed="true"]').count(), 0);
     });
 
-    await check('service worker caches complete version 5.3.2 shell, twelve songs, and original audio', async () => {
+    await check('service worker caches complete version 5.4.0 shell, thirteen songs, and original audio', async () => {
       await page.locator('#offline.ready').waitFor({ timeout: 30000 });
-      assert.match(await page.locator('#offline.ready').textContent(), /12\s+låtar/);
+      assert.match(await page.locator('#offline.ready').textContent(), /13\s+låtar/);
       await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller));
       const cache = await page.evaluate(async () => {
-        const current = await caches.open('fart-machine-v5.3.2');
+        const current = await caches.open('fart-machine-v5.4.0');
         const keys = await current.keys();
         return Promise.all(keys.map(async request => {
           const response = await current.match(request);
@@ -375,7 +380,7 @@ async function main() {
       });
       assert.ok(cache.some(entry => entry.path === '/app-v4.4.js'));
       assert.ok(cache.some(entry => entry.path === '/song-icons.svg'), 'the new song illustrations are cached');
-      assert.equal(cache.length, 37);
+      assert.equal(cache.length, 38);
       assert.deepEqual(cache.filter(entry => /\/audio\/songs\//.test(entry.path)).map(entry => entry.path).sort(), expectedSongIds.map(id => '/audio/songs/' + id + '.mp3').sort());
       assert.equal(cache.filter(entry => /\/audio\/[^/]+\.mp3$/.test(entry.path)).length, 9);
       for (const entry of cache) {
@@ -387,19 +392,19 @@ async function main() {
         if (entry.path.endsWith('.wav')) assert.match(entry.type, /audio\/wav|audio\/x-wav/);
       }
       const status = await page.evaluate(() => new Promise(resolve => { const channel = new MessageChannel(); channel.port1.onmessage = event => resolve(event.data); navigator.serviceWorker.controller.postMessage({ type: 'CACHE_STATUS' }, [channel.port2]); }));
-      assert.equal(status.version, '5.3.2');
+      assert.equal(status.version, '5.4.0');
       assert.equal(status.ready, true);
       assert.equal(status.sounds, 9);
-      assert.equal(status.songs, 12);
+      assert.equal(status.songs, 13);
     }, true, true);
 
-    await check(designOnly ? 'offline reload, rendered illustrations, and byte range responses work without network' : replacementOnly ? 'offline twelve-song playback restores captions and all twelve byte ranges work without network' : 'offline reload, all song playback, and byte range responses work without network', async () => {
+    await check(designOnly ? 'offline reload, rendered illustrations, and byte range responses work without network' : replacementOnly ? 'offline thirteen-song playback restores captions and all thirteen byte ranges work without network' : 'offline reload, all song playback, and byte range responses work without network', async () => {
       await context.setOffline(true);
       await page.reload();
       await page.locator('#offline.ready').waitFor({ timeout: 15000 });
       for (const song of playbackSongs) await playSong(song);
       for (const id of playbackPads) { await playAndWait(page, '#grid [data-sound="' + id + '"]'); await stop(page); }
-      const paths = await page.evaluate(async () => (await (await caches.open('fart-machine-v5.3.2')).keys()).map(request => new URL(request.url).pathname).filter(url => url.includes('/audio/songs/')));
+      const paths = await page.evaluate(async () => (await (await caches.open('fart-machine-v5.4.0')).keys()).map(request => new URL(request.url).pathname).filter(url => url.includes('/audio/songs/')));
       for (const asset of paths) {
         const result = await page.evaluate(async asset => {
           const response = await fetch(asset, { headers: { Range: 'bytes=0-63' } });
@@ -470,7 +475,7 @@ async function main() {
       } finally { await pendingContext.close(); }
     });
 
-    await check('all twelve song titles and artist captions fit desktop, tablet, and narrow mobile cards', async () => {
+    await check('all thirteen song titles and artist captions fit desktop, tablet, and narrow mobile cards', async () => {
       const responsiveGeometry = [];
       try {
         for (const width of [320, 390, 768, 1024]) {

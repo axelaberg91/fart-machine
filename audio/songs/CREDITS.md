@@ -1,6 +1,6 @@
 # Fart-song recordings
 
-Twelve independently arranged fart orchestras. The website plays finished local MP3s
+Thirteen independently arranged fart orchestras. The website plays finished local MP3s
 through native HTML audio. Every audible instrument comes from the nine recorded
 farts below: no voices, original song recordings, synth oscillators or drum libraries.
 
@@ -71,6 +71,7 @@ score page or downloaded MIDI is an app asset.
 | `imperial-march.mp3` | John Williams / John Williams | 108 BPM | 27.87 s |
 | `seven-nation-army.mp3` | The White Stripes / Jack White | 124 BPM | 28.30 s |
 | `through-the-fire-and-flames.mp3` | DragonForce / Herman Li, ZP Theart, Sam Totman and Vadim Pruzhanov | 200 BPM | 15.60 s |
+| `erika.mp3` | Herms Niel | 120 BPM | 39.20 s |
 
 ### Greta Gris
 
@@ -270,3 +271,9 @@ Python, NumPy and FFmpeg dependencies:
 ```sh
 python tests/power-metal-pitch.py --ffmpeg /path/to/ffmpeg
 ```
+
+### Erika
+
+Main strain, contrasting middle section and return, transposed from the reference score in G major to C major. The written three-beat replies use three short recorded fart hits. Tempo and accompaniment are arrangement choices. Music by Herms Niel (died 1954). Public domain in Sweden and other life-plus-70 jurisdictions. CC0 applies to the source fart recordings.
+
+- [Melody notation](https://en.wikipedia.org/wiki/Erika_(song)#Music).
