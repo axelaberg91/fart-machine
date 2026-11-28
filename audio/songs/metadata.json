@@ -26,7 +26,7 @@
       "looped": false
     }
   },
-  "articulation": "12 layered recorded-fart orchestras with distinct grooves; Sandstorm retains its tight alternating attacks; all sources, musical roles and timing are documented per song",
+  "articulation": "13 layered recorded-fart orchestras with distinct grooves; Sandstorm retains its tight alternating attacks; all sources, musical roles and timing are documented per song",
   "format": {
     "codec": "mp3",
     "mime": "audio/mpeg",
@@ -70481,6 +70481,5859 @@
           ]
         }
       ]
+    },
+    {
+      "id": "erika",
+      "title": "Erika",
+      "bpm": 120,
+      "meter": "2/4",
+      "melody": "Erika — Herms Niel",
+      "composition_rights": "Music by Herms Niel (died 1954). Public domain in Sweden and other life-plus-70 jurisdictions. CC0 applies to the source fart recordings.",
+      "file": "audio/songs/erika.mp3",
+      "arrangement": "march fart orchestra with tuned lead, bass, chord replies, a distinct rhythmic groove, short recorded attacks, phrase fills and a comic ending",
+      "source_notation": "Main strain, contrasting middle section and return, transposed from the reference score in G major to C major. The written three-beat replies use three short recorded fart hits. Tempo and accompaniment are arrangement choices.",
+      "references": [
+        "https://en.wikipedia.org/wiki/Erika_(song)#Music"
+      ],
+      "format": {
+        "codec": "mp3",
+        "mime": "audio/mpeg",
+        "sample_rate": 44100,
+        "channels": 2,
+        "bitrate_kbps": 128
+      },
+      "notes": [
+        {
+          "beat": 0,
+          "note": "E3",
+          "duration": 1.5
+        },
+        {
+          "beat": 1.5,
+          "note": "F3",
+          "duration": 0.5
+        },
+        {
+          "beat": 2,
+          "note": "G3",
+          "duration": 1
+        },
+        {
+          "beat": 3,
+          "note": "G3",
+          "duration": 1
+        },
+        {
+          "beat": 4,
+          "note": "G3",
+          "duration": 1
+        },
+        {
+          "beat": 5,
+          "note": "C4",
+          "duration": 1
+        },
+        {
+          "beat": 6,
+          "note": "C4",
+          "duration": 1
+        },
+        {
+          "beat": 7,
+          "note": "E4",
+          "duration": 1
+        },
+        {
+          "beat": 8,
+          "note": "E4",
+          "duration": 1.5
+        },
+        {
+          "beat": 9.5,
+          "note": "D4",
+          "duration": 0.5
+        },
+        {
+          "beat": 10,
+          "note": "C4",
+          "duration": 1
+        },
+        {
+          "beat": 14,
+          "note": "B3",
+          "duration": 1
+        },
+        {
+          "beat": 15,
+          "note": "C4",
+          "duration": 1
+        },
+        {
+          "beat": 16,
+          "note": "D4",
+          "duration": 1
+        },
+        {
+          "beat": 20,
+          "note": "E4",
+          "duration": 1.5
+        },
+        {
+          "beat": 21.5,
+          "note": "D4",
+          "duration": 0.5
+        },
+        {
+          "beat": 22,
+          "note": "C4",
+          "duration": 1
+        },
+        {
+          "beat": 26,
+          "note": "G3",
+          "duration": 1.5
+        },
+        {
+          "beat": 27.5,
+          "note": "C4",
+          "duration": 0.5
+        },
+        {
+          "beat": 28,
+          "note": "B3",
+          "duration": 1
+        },
+        {
+          "beat": 29,
+          "note": "B3",
+          "duration": 1
+        },
+        {
+          "beat": 30,
+          "note": "B3",
+          "duration": 1
+        },
+        {
+          "beat": 31,
+          "note": "B3",
+          "duration": 1
+        },
+        {
+          "beat": 32,
+          "note": "A3",
+          "duration": 1
+        },
+        {
+          "beat": 33,
+          "note": "B3",
+          "duration": 1
+        },
+        {
+          "beat": 34,
+          "note": "C4",
+          "duration": 1
+        },
+        {
+          "beat": 38,
+          "note": "B3",
+          "duration": 1.5
+        },
+        {
+          "beat": 39.5,
+          "note": "C4",
+          "duration": 0.5
+        },
+        {
+          "beat": 40,
+          "note": "D4",
+          "duration": 1
+        },
+        {
+          "beat": 41,
+          "note": "D4",
+          "duration": 1
+        },
+        {
+          "beat": 42,
+          "note": "D4",
+          "duration": 1
+        },
+        {
+          "beat": 43,
+          "note": "D4",
+          "duration": 1
+        },
+        {
+          "beat": 44,
+          "note": "G4",
+          "duration": 1.5
+        },
+        {
+          "beat": 45.5,
+          "note": "F4",
+          "duration": 0.5
+        },
+        {
+          "beat": 46,
+          "note": "E4",
+          "duration": 1
+        },
+        {
+          "beat": 50,
+          "note": "E3",
+          "duration": 1.5
+        },
+        {
+          "beat": 51.5,
+          "note": "F3",
+          "duration": 0.5
+        },
+        {
+          "beat": 52,
+          "note": "G3",
+          "duration": 1
+        },
+        {
+          "beat": 53,
+          "note": "G3",
+          "duration": 1
+        },
+        {
+          "beat": 54,
+          "note": "G3",
+          "duration": 1
+        },
+        {
+          "beat": 55,
+          "note": "C4",
+          "duration": 1
+        },
+        {
+          "beat": 56,
+          "note": "C4",
+          "duration": 1
+        },
+        {
+          "beat": 57,
+          "note": "E4",
+          "duration": 1
+        },
+        {
+          "beat": 58,
+          "note": "E4",
+          "duration": 1.5
+        },
+        {
+          "beat": 59.5,
+          "note": "D4",
+          "duration": 0.5
+        },
+        {
+          "beat": 60,
+          "note": "C4",
+          "duration": 1
+        },
+        {
+          "beat": 64,
+          "note": "B3",
+          "duration": 1
+        },
+        {
+          "beat": 65,
+          "note": "C4",
+          "duration": 1
+        },
+        {
+          "beat": 66,
+          "note": "D4",
+          "duration": 1
+        },
+        {
+          "beat": 70,
+          "note": "E4",
+          "duration": 1.5
+        },
+        {
+          "beat": 71.5,
+          "note": "D4",
+          "duration": 0.5
+        },
+        {
+          "beat": 72,
+          "note": "C4",
+          "duration": 1
+        }
+      ],
+      "chords": [
+        {
+          "beat": 0,
+          "duration": 2.0,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 2,
+          "duration": 2,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 4,
+          "duration": 2,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 6,
+          "duration": 2,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 8,
+          "duration": 2.0,
+          "notes": [
+            "F3",
+            "A3",
+            "C4"
+          ]
+        },
+        {
+          "beat": 10,
+          "duration": 1,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 14,
+          "duration": 2,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 16,
+          "duration": 1,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 20,
+          "duration": 2.0,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 22,
+          "duration": 1,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 26,
+          "duration": 2.0,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 28,
+          "duration": 2,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 30,
+          "duration": 2,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 32,
+          "duration": 2,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 34,
+          "duration": 1,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 38,
+          "duration": 2.0,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 40,
+          "duration": 2,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 42,
+          "duration": 2,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 44,
+          "duration": 2.0,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 46,
+          "duration": 1,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 50,
+          "duration": 2.0,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 52,
+          "duration": 2,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 54,
+          "duration": 2,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 56,
+          "duration": 2,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 58,
+          "duration": 2.0,
+          "notes": [
+            "F3",
+            "A3",
+            "C4"
+          ]
+        },
+        {
+          "beat": 60,
+          "duration": 1,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 64,
+          "duration": 2,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 66,
+          "duration": 1,
+          "notes": [
+            "G3",
+            "B3",
+            "D4"
+          ]
+        },
+        {
+          "beat": 70,
+          "duration": 2.0,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        },
+        {
+          "beat": 72,
+          "duration": 1,
+          "notes": [
+            "C3",
+            "E3",
+            "G3"
+          ]
+        }
+      ],
+      "orchestra": {
+        "sources": [
+          {
+            "key": "smygaren",
+            "file": "audio/smygaren.mp3",
+            "title": "Fart 1",
+            "author": "Breviceps",
+            "source_page": "https://freesound.org/people/Breviceps/sounds/445998/",
+            "download_url": "https://cdn.freesound.org/previews/445/445998_9159316-hq.mp3",
+            "license": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sha256": "fa2e4edb297ec65372a5fee6705128a307bcadc0b0245ad29e9681a8955bf96e",
+            "bytes": 22493,
+            "duration": 0.862041,
+            "format": {
+              "codec_name": "mp3",
+              "sample_rate": "44100",
+              "channels": 2,
+              "validator": "MPEG Layer III frame scan"
+            }
+          },
+          {
+            "key": "kanonen",
+            "file": "audio/kanonen.mp3",
+            "title": "Fart 2",
+            "author": "Breviceps",
+            "source_page": "https://freesound.org/people/Breviceps/sounds/445999/",
+            "download_url": "https://cdn.freesound.org/previews/445/445999_9159316-hq.mp3",
+            "license": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sha256": "569793c01b0f84b63a9d55029f004332f918d1370132fb75fba0873995a3f6c1",
+            "bytes": 31423,
+            "duration": 1.149388,
+            "format": {
+              "codec_name": "mp3",
+              "sample_rate": "44100",
+              "channels": 2,
+              "validator": "MPEG Layer III frame scan"
+            }
+          },
+          {
+            "key": "blota",
+            "file": "audio/blota.mp3",
+            "title": "Diarrhea",
+            "author": "Breviceps",
+            "source_page": "https://freesound.org/people/Breviceps/sounds/445997/",
+            "download_url": "https://cdn.freesound.org/previews/445/445997_9159316-hq.mp3",
+            "license": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sha256": "a8709692b0719509700a38897f2de217b02f12af5f9a9a4768351623b8f8e8f2",
+            "bytes": 23487,
+            "duration": 0.835918,
+            "format": {
+              "codec_name": "mp3",
+              "sample_rate": "44100",
+              "channels": 2,
+              "validator": "MPEG Layer III frame scan"
+            }
+          },
+          {
+            "key": "trumpeten",
+            "file": "audio/trumpeten.mp3",
+            "title": "fart,bum,trumpet,poop.wav",
+            "author": "sorce",
+            "source_page": "https://freesound.org/people/sorce/sounds/431621/",
+            "download_url": "https://cdn.freesound.org/previews/431/431621_144433-hq.mp3",
+            "license": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sha256": "cf58ca41e3b6fb183995a099bc88e084df3561110aefc40ee9f9040cbd815c63",
+            "bytes": 102768,
+            "duration": 4.512,
+            "format": {
+              "codec_name": "mp3",
+              "sample_rate": "48000",
+              "channels": 1,
+              "validator": "MPEG Layer III frame scan"
+            }
+          },
+          {
+            "key": "ankan",
+            "file": "audio/ankan.mp3",
+            "title": "Fart 3",
+            "author": "Breviceps",
+            "source_page": "https://freesound.org/people/Breviceps/sounds/446000/",
+            "download_url": "https://cdn.freesound.org/previews/446/446000_9159316-hq.mp3",
+            "license": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sha256": "da890ff85703358d2e3fbcf5271ccf4fe76a15e07dbed5efabed65eb4ae4a210",
+            "bytes": 26774,
+            "duration": 0.966531,
+            "format": {
+              "codec_name": "mp3",
+              "sample_rate": "44100",
+              "channels": 2,
+              "validator": "MPEG Layer III frame scan"
+            }
+          },
+          {
+            "key": "vulkanen",
+            "file": "audio/vulkanen.mp3",
+            "title": "Blubberfreak Fart 3",
+            "author": "Blubberfreak",
+            "source_page": "https://freesound.org/people/Blubberfreak/sounds/732057/",
+            "download_url": "https://cdn.freesound.org/previews/732/732057_15881540-hq.mp3",
+            "license": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sha256": "c90baedd94619d3d351e556f585dc56067ca9d1f976bfa6ce15f9240ff8a49f6",
+            "bytes": 66384,
+            "duration": 2.616,
+            "format": {
+              "codec_name": "mp3",
+              "sample_rate": "48000",
+              "channels": 2,
+              "validator": "MPEG Layer III frame scan"
+            }
+          },
+          {
+            "key": "snabbisen",
+            "file": "audio/snabbisen.mp3",
+            "title": "FART.wav",
+            "author": "C-V",
+            "source_page": "https://freesound.org/people/C-V/sounds/506994/",
+            "download_url": "https://cdn.freesound.org/previews/506/506994_8956746-hq.mp3",
+            "license": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sha256": "912a288d0e14f0d2e68e6904bb1215f9e38080e76d6adede7e0b488e24e8fb00",
+            "bytes": 6864,
+            "duration": 0.552,
+            "format": {
+              "codec_name": "mp3",
+              "sample_rate": "48000",
+              "channels": 2,
+              "validator": "MPEG Layer III frame scan"
+            }
+          },
+          {
+            "key": "raketen",
+            "file": "audio/raketen.mp3",
+            "title": "FART - 2",
+            "author": "SamuelGremaud",
+            "source_page": "https://freesound.org/people/SamuelGremaud/sounds/518699/",
+            "download_url": "https://cdn.freesound.org/previews/518/518699_8031303-hq.mp3",
+            "license": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sha256": "37686fdfe462b3609246b9223a73c912f2417b49bfbdb21c7603c17b0c40e878",
+            "bytes": 31872,
+            "duration": 1.32,
+            "format": {
+              "codec_name": "mp3",
+              "sample_rate": "48000",
+              "channels": 2,
+              "validator": "MPEG Layer III frame scan"
+            }
+          },
+          {
+            "key": "katastrofen",
+            "file": "audio/katastrofen.mp3",
+            "title": "Fart 3",
+            "author": "Under7dude",
+            "source_page": "https://freesound.org/people/Under7dude/sounds/163381/",
+            "download_url": "https://cdn.freesound.org/previews/163/163381_2943714-hq.mp3",
+            "license": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sha256": "b637625415830a5baa34b2db1dd2fd6da3f404670516db2aa6a753e157a2d56a",
+            "bytes": 61200,
+            "duration": 2.616,
+            "format": {
+              "codec_name": "mp3",
+              "sample_rate": "48000",
+              "channels": 2,
+              "validator": "MPEG Layer III frame scan"
+            }
+          }
+        ],
+        "events": [
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 0,
+            "note": "E3",
+            "start_seconds": 0.04,
+            "length_seconds": 0.675011,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 0,
+            "note": null,
+            "start_seconds": 0.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 0.018,
+            "note": "E2",
+            "start_seconds": 0.049002,
+            "length_seconds": 0.7,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 1.5,
+            "note": "F3",
+            "start_seconds": 0.79,
+            "length_seconds": 0.224989,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 1.5,
+            "note": null,
+            "start_seconds": 0.79,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 2,
+            "note": "G3",
+            "start_seconds": 1.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 2,
+            "note": null,
+            "start_seconds": 1.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 2.018,
+            "note": "G2",
+            "start_seconds": 1.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 3,
+            "note": "G3",
+            "start_seconds": 1.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 3,
+            "note": null,
+            "start_seconds": 1.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 3.018,
+            "note": "G2",
+            "start_seconds": 1.549002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 4,
+            "note": "G3",
+            "start_seconds": 2.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 4,
+            "note": null,
+            "start_seconds": 2.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 4.018,
+            "note": "G2",
+            "start_seconds": 2.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 5,
+            "note": "C4",
+            "start_seconds": 2.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 5,
+            "note": null,
+            "start_seconds": 2.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 5.018,
+            "note": "C3",
+            "start_seconds": 2.549002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 6,
+            "note": "C4",
+            "start_seconds": 3.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 6,
+            "note": null,
+            "start_seconds": 3.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 6.018,
+            "note": "C3",
+            "start_seconds": 3.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 7,
+            "note": "E4",
+            "start_seconds": 3.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 7,
+            "note": null,
+            "start_seconds": 3.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 7.018,
+            "note": "E3",
+            "start_seconds": 3.549002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 8,
+            "note": "E4",
+            "start_seconds": 4.04,
+            "length_seconds": 0.675011,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 8,
+            "note": null,
+            "start_seconds": 4.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 8.018,
+            "note": "E3",
+            "start_seconds": 4.049002,
+            "length_seconds": 0.7,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 9.5,
+            "note": "D4",
+            "start_seconds": 4.79,
+            "length_seconds": 0.224989,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 9.5,
+            "note": null,
+            "start_seconds": 4.79,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 10,
+            "note": "C4",
+            "start_seconds": 5.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 10,
+            "note": null,
+            "start_seconds": 5.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 10.018,
+            "note": "C3",
+            "start_seconds": 5.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 14,
+            "note": "B3",
+            "start_seconds": 7.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 14,
+            "note": null,
+            "start_seconds": 7.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 14.018,
+            "note": "B2",
+            "start_seconds": 7.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 15,
+            "note": "C4",
+            "start_seconds": 7.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 15,
+            "note": null,
+            "start_seconds": 7.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 15.018,
+            "note": "C3",
+            "start_seconds": 7.549002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 16,
+            "note": "D4",
+            "start_seconds": 8.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 16,
+            "note": null,
+            "start_seconds": 8.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 16.018,
+            "note": "D3",
+            "start_seconds": 8.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 20,
+            "note": "E4",
+            "start_seconds": 10.04,
+            "length_seconds": 0.675011,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 20,
+            "note": null,
+            "start_seconds": 10.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 20.018,
+            "note": "E3",
+            "start_seconds": 10.049002,
+            "length_seconds": 0.7,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 21.5,
+            "note": "D4",
+            "start_seconds": 10.79,
+            "length_seconds": 0.224989,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 21.5,
+            "note": null,
+            "start_seconds": 10.79,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 22,
+            "note": "C4",
+            "start_seconds": 11.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 22,
+            "note": null,
+            "start_seconds": 11.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 22.018,
+            "note": "C3",
+            "start_seconds": 11.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 26,
+            "note": "G3",
+            "start_seconds": 13.04,
+            "length_seconds": 0.675011,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 26,
+            "note": null,
+            "start_seconds": 13.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 26.018,
+            "note": "G2",
+            "start_seconds": 13.049002,
+            "length_seconds": 0.7,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 27.5,
+            "note": "C4",
+            "start_seconds": 13.79,
+            "length_seconds": 0.224989,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 27.5,
+            "note": null,
+            "start_seconds": 13.79,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 28,
+            "note": "B3",
+            "start_seconds": 14.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 28,
+            "note": null,
+            "start_seconds": 14.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 28.018,
+            "note": "B2",
+            "start_seconds": 14.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 29,
+            "note": "B3",
+            "start_seconds": 14.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 29,
+            "note": null,
+            "start_seconds": 14.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 29.018,
+            "note": "B2",
+            "start_seconds": 14.549002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 30,
+            "note": "B3",
+            "start_seconds": 15.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 30,
+            "note": null,
+            "start_seconds": 15.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 30.018,
+            "note": "B2",
+            "start_seconds": 15.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 31,
+            "note": "B3",
+            "start_seconds": 15.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 31,
+            "note": null,
+            "start_seconds": 15.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 31.018,
+            "note": "B2",
+            "start_seconds": 15.549002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 32,
+            "note": "A3",
+            "start_seconds": 16.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 32,
+            "note": null,
+            "start_seconds": 16.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 32.018,
+            "note": "A2",
+            "start_seconds": 16.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 33,
+            "note": "B3",
+            "start_seconds": 16.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 33,
+            "note": null,
+            "start_seconds": 16.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 33.018,
+            "note": "B2",
+            "start_seconds": 16.549002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 34,
+            "note": "C4",
+            "start_seconds": 17.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 34,
+            "note": null,
+            "start_seconds": 17.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 34.018,
+            "note": "C3",
+            "start_seconds": 17.049002,
+            "length_seconds": 0.54,
+            "gain": 0.2064,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 38,
+            "note": "B3",
+            "start_seconds": 19.04,
+            "length_seconds": 0.675011,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 38,
+            "note": null,
+            "start_seconds": 19.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 38.018,
+            "note": "B2",
+            "start_seconds": 19.049002,
+            "length_seconds": 0.7,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 39.5,
+            "note": "C4",
+            "start_seconds": 19.79,
+            "length_seconds": 0.224989,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 39.5,
+            "note": null,
+            "start_seconds": 19.79,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 40,
+            "note": "D4",
+            "start_seconds": 20.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 40,
+            "note": null,
+            "start_seconds": 20.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 40.018,
+            "note": "D3",
+            "start_seconds": 20.049002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 41,
+            "note": "D4",
+            "start_seconds": 20.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 41,
+            "note": null,
+            "start_seconds": 20.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 41.018,
+            "note": "D3",
+            "start_seconds": 20.549002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 42,
+            "note": "D4",
+            "start_seconds": 21.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 42,
+            "note": null,
+            "start_seconds": 21.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 42.018,
+            "note": "D3",
+            "start_seconds": 21.049002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 43,
+            "note": "D4",
+            "start_seconds": 21.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 43,
+            "note": null,
+            "start_seconds": 21.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 43.018,
+            "note": "D3",
+            "start_seconds": 21.549002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 44,
+            "note": "G4",
+            "start_seconds": 22.04,
+            "length_seconds": 0.675011,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 44,
+            "note": null,
+            "start_seconds": 22.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 44.018,
+            "note": "G3",
+            "start_seconds": 22.049002,
+            "length_seconds": 0.7,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 45.5,
+            "note": "F4",
+            "start_seconds": 22.79,
+            "length_seconds": 0.224989,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 45.5,
+            "note": null,
+            "start_seconds": 22.79,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 46,
+            "note": "E4",
+            "start_seconds": 23.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 46,
+            "note": null,
+            "start_seconds": 23.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 46.018,
+            "note": "E3",
+            "start_seconds": 23.049002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 50,
+            "note": "E3",
+            "start_seconds": 25.04,
+            "length_seconds": 0.675011,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 50,
+            "note": null,
+            "start_seconds": 25.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 50.018,
+            "note": "E2",
+            "start_seconds": 25.049002,
+            "length_seconds": 0.7,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 51.5,
+            "note": "F3",
+            "start_seconds": 25.79,
+            "length_seconds": 0.224989,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 51.5,
+            "note": null,
+            "start_seconds": 25.79,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 52,
+            "note": "G3",
+            "start_seconds": 26.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 52,
+            "note": null,
+            "start_seconds": 26.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 52.018,
+            "note": "G2",
+            "start_seconds": 26.049002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 53,
+            "note": "G3",
+            "start_seconds": 26.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 53,
+            "note": null,
+            "start_seconds": 26.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 53.018,
+            "note": "G2",
+            "start_seconds": 26.549002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 54,
+            "note": "G3",
+            "start_seconds": 27.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 54,
+            "note": null,
+            "start_seconds": 27.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 54.018,
+            "note": "G2",
+            "start_seconds": 27.049002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 55,
+            "note": "C4",
+            "start_seconds": 27.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 55,
+            "note": null,
+            "start_seconds": 27.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 55.018,
+            "note": "C3",
+            "start_seconds": 27.549002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 56,
+            "note": "C4",
+            "start_seconds": 28.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 56,
+            "note": null,
+            "start_seconds": 28.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 56.018,
+            "note": "C3",
+            "start_seconds": 28.049002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 57,
+            "note": "E4",
+            "start_seconds": 28.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 57,
+            "note": null,
+            "start_seconds": 28.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 57.018,
+            "note": "E3",
+            "start_seconds": 28.549002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 58,
+            "note": "E4",
+            "start_seconds": 29.04,
+            "length_seconds": 0.675011,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 58,
+            "note": null,
+            "start_seconds": 29.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 58.018,
+            "note": "E3",
+            "start_seconds": 29.049002,
+            "length_seconds": 0.7,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 59.5,
+            "note": "D4",
+            "start_seconds": 29.79,
+            "length_seconds": 0.224989,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 59.5,
+            "note": null,
+            "start_seconds": 29.79,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 60,
+            "note": "C4",
+            "start_seconds": 30.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 60,
+            "note": null,
+            "start_seconds": 30.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 60.018,
+            "note": "C3",
+            "start_seconds": 30.049002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 64,
+            "note": "B3",
+            "start_seconds": 32.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 64,
+            "note": null,
+            "start_seconds": 32.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 64.018,
+            "note": "B2",
+            "start_seconds": 32.049002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 65,
+            "note": "C4",
+            "start_seconds": 32.54,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 65,
+            "note": null,
+            "start_seconds": 32.54,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 65.018,
+            "note": "C3",
+            "start_seconds": 32.549002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 66,
+            "note": "D4",
+            "start_seconds": 33.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 66,
+            "note": null,
+            "start_seconds": 33.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 66.018,
+            "note": "D3",
+            "start_seconds": 33.049002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 70,
+            "note": "E4",
+            "start_seconds": 35.04,
+            "length_seconds": 0.675011,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "blota",
+            "beat": 70,
+            "note": null,
+            "start_seconds": 35.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 70.018,
+            "note": "E3",
+            "start_seconds": 35.049002,
+            "length_seconds": 0.7,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 71.5,
+            "note": "D4",
+            "start_seconds": 35.79,
+            "length_seconds": 0.224989,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "snabbisen",
+            "beat": 71.5,
+            "note": null,
+            "start_seconds": 35.79,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "lead",
+            "source": "trumpeten",
+            "beat": 72,
+            "note": "C4",
+            "start_seconds": 36.04,
+            "length_seconds": 0.45,
+            "gain": 1.0,
+            "pan": -0.06
+          },
+          {
+            "role": "lead-attacks",
+            "source": "kanonen",
+            "beat": 72,
+            "note": null,
+            "start_seconds": 36.04,
+            "length_seconds": 0.064989,
+            "gain": 0.17,
+            "pan": 0.07
+          },
+          {
+            "role": "low-brass",
+            "source": "trumpeten",
+            "beat": 72.018,
+            "note": "C3",
+            "start_seconds": 36.049002,
+            "length_seconds": 0.54,
+            "gain": 0.26880000000000004,
+            "pan": 0.25
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 0.0,
+            "note": "C2",
+            "start_seconds": 0.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 1.0,
+            "note": "C2",
+            "start_seconds": 0.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 0.0,
+            "note": "C4",
+            "start_seconds": 0.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 0.0,
+            "note": "E3",
+            "start_seconds": 0.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 0.0,
+            "note": "G3",
+            "start_seconds": 0.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 2.0,
+            "note": "C2",
+            "start_seconds": 1.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 3.0,
+            "note": "C2",
+            "start_seconds": 1.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 2.0,
+            "note": "C4",
+            "start_seconds": 1.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 2.0,
+            "note": "E3",
+            "start_seconds": 1.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 2.0,
+            "note": "G3",
+            "start_seconds": 1.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 4.0,
+            "note": "C2",
+            "start_seconds": 2.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 5.0,
+            "note": "C2",
+            "start_seconds": 2.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 4.0,
+            "note": "C4",
+            "start_seconds": 2.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 4.0,
+            "note": "E3",
+            "start_seconds": 2.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 4.0,
+            "note": "G3",
+            "start_seconds": 2.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 6.0,
+            "note": "C2",
+            "start_seconds": 3.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 7.0,
+            "note": "C2",
+            "start_seconds": 3.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 6.0,
+            "note": "C4",
+            "start_seconds": 3.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 6.0,
+            "note": "E3",
+            "start_seconds": 3.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 6.0,
+            "note": "G3",
+            "start_seconds": 3.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 8.0,
+            "note": "F2",
+            "start_seconds": 4.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 9.0,
+            "note": "F2",
+            "start_seconds": 4.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 8.0,
+            "note": "F3",
+            "start_seconds": 4.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 8.0,
+            "note": "A3",
+            "start_seconds": 4.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 8.0,
+            "note": "C4",
+            "start_seconds": 4.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 10.0,
+            "note": "C2",
+            "start_seconds": 5.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 10.0,
+            "note": "C4",
+            "start_seconds": 5.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 10.0,
+            "note": "E3",
+            "start_seconds": 5.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 10.0,
+            "note": "G3",
+            "start_seconds": 5.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 14.0,
+            "note": "G2",
+            "start_seconds": 7.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 15.0,
+            "note": "G2",
+            "start_seconds": 7.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 14.0,
+            "note": "G3",
+            "start_seconds": 7.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 14.0,
+            "note": "B3",
+            "start_seconds": 7.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 14.0,
+            "note": "D4",
+            "start_seconds": 7.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 16.0,
+            "note": "G2",
+            "start_seconds": 8.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 16.0,
+            "note": "G3",
+            "start_seconds": 8.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 16.0,
+            "note": "B3",
+            "start_seconds": 8.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 16.0,
+            "note": "D4",
+            "start_seconds": 8.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 20.0,
+            "note": "C2",
+            "start_seconds": 10.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 21.0,
+            "note": "C2",
+            "start_seconds": 10.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 20.0,
+            "note": "C4",
+            "start_seconds": 10.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 20.0,
+            "note": "E3",
+            "start_seconds": 10.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 20.0,
+            "note": "G3",
+            "start_seconds": 10.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 22.0,
+            "note": "C2",
+            "start_seconds": 11.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 22.0,
+            "note": "C4",
+            "start_seconds": 11.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 22.0,
+            "note": "E3",
+            "start_seconds": 11.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 22.0,
+            "note": "G3",
+            "start_seconds": 11.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 26.0,
+            "note": "C2",
+            "start_seconds": 13.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 27.0,
+            "note": "C2",
+            "start_seconds": 13.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 26.0,
+            "note": "C4",
+            "start_seconds": 13.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 26.0,
+            "note": "E3",
+            "start_seconds": 13.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 26.0,
+            "note": "G3",
+            "start_seconds": 13.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 28.0,
+            "note": "G2",
+            "start_seconds": 14.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 29.0,
+            "note": "G2",
+            "start_seconds": 14.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 28.0,
+            "note": "G3",
+            "start_seconds": 14.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 28.0,
+            "note": "B3",
+            "start_seconds": 14.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 28.0,
+            "note": "D4",
+            "start_seconds": 14.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 30.0,
+            "note": "G2",
+            "start_seconds": 15.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 31.0,
+            "note": "G2",
+            "start_seconds": 15.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 30.0,
+            "note": "G3",
+            "start_seconds": 15.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 30.0,
+            "note": "B3",
+            "start_seconds": 15.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 30.0,
+            "note": "D4",
+            "start_seconds": 15.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 32.0,
+            "note": "G2",
+            "start_seconds": 16.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 33.0,
+            "note": "G2",
+            "start_seconds": 16.54,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 32.0,
+            "note": "G3",
+            "start_seconds": 16.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 32.0,
+            "note": "B3",
+            "start_seconds": 16.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 32.0,
+            "note": "D4",
+            "start_seconds": 16.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 34.0,
+            "note": "C2",
+            "start_seconds": 17.04,
+            "length_seconds": 0.36,
+            "gain": 0.48160000000000003,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 34.0,
+            "note": "C4",
+            "start_seconds": 17.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 34.0,
+            "note": "E3",
+            "start_seconds": 17.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 34.0,
+            "note": "G3",
+            "start_seconds": 17.04,
+            "length_seconds": 0.23,
+            "gain": 0.23220000000000002,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 38.0,
+            "note": "G2",
+            "start_seconds": 19.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 39.0,
+            "note": "G2",
+            "start_seconds": 19.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 38.0,
+            "note": "G3",
+            "start_seconds": 19.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 38.0,
+            "note": "B3",
+            "start_seconds": 19.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 38.0,
+            "note": "D4",
+            "start_seconds": 19.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 40.0,
+            "note": "G2",
+            "start_seconds": 20.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 41.0,
+            "note": "G2",
+            "start_seconds": 20.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 40.0,
+            "note": "G3",
+            "start_seconds": 20.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 40.0,
+            "note": "B3",
+            "start_seconds": 20.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 40.0,
+            "note": "D4",
+            "start_seconds": 20.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 42.0,
+            "note": "G2",
+            "start_seconds": 21.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 43.0,
+            "note": "G2",
+            "start_seconds": 21.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 42.0,
+            "note": "G3",
+            "start_seconds": 21.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 42.0,
+            "note": "B3",
+            "start_seconds": 21.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 42.0,
+            "note": "D4",
+            "start_seconds": 21.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 44.0,
+            "note": "G2",
+            "start_seconds": 22.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 45.0,
+            "note": "G2",
+            "start_seconds": 22.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 44.0,
+            "note": "G3",
+            "start_seconds": 22.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 44.0,
+            "note": "B3",
+            "start_seconds": 22.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 44.0,
+            "note": "D4",
+            "start_seconds": 22.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 46.0,
+            "note": "C2",
+            "start_seconds": 23.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 46.0,
+            "note": "C4",
+            "start_seconds": 23.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 46.0,
+            "note": "E3",
+            "start_seconds": 23.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 46.0,
+            "note": "G3",
+            "start_seconds": 23.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 50.0,
+            "note": "C2",
+            "start_seconds": 25.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 51.0,
+            "note": "C2",
+            "start_seconds": 25.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 50.0,
+            "note": "C4",
+            "start_seconds": 25.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 50.0,
+            "note": "E3",
+            "start_seconds": 25.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 50.0,
+            "note": "G3",
+            "start_seconds": 25.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 52.0,
+            "note": "C2",
+            "start_seconds": 26.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 53.0,
+            "note": "C2",
+            "start_seconds": 26.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 52.0,
+            "note": "C4",
+            "start_seconds": 26.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 52.0,
+            "note": "E3",
+            "start_seconds": 26.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 52.0,
+            "note": "G3",
+            "start_seconds": 26.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 54.0,
+            "note": "C2",
+            "start_seconds": 27.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 55.0,
+            "note": "C2",
+            "start_seconds": 27.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 54.0,
+            "note": "C4",
+            "start_seconds": 27.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 54.0,
+            "note": "E3",
+            "start_seconds": 27.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 54.0,
+            "note": "G3",
+            "start_seconds": 27.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 56.0,
+            "note": "C2",
+            "start_seconds": 28.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 57.0,
+            "note": "C2",
+            "start_seconds": 28.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 56.0,
+            "note": "C4",
+            "start_seconds": 28.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 56.0,
+            "note": "E3",
+            "start_seconds": 28.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 56.0,
+            "note": "G3",
+            "start_seconds": 28.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 58.0,
+            "note": "F2",
+            "start_seconds": 29.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 59.0,
+            "note": "F2",
+            "start_seconds": 29.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 58.0,
+            "note": "F3",
+            "start_seconds": 29.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 58.0,
+            "note": "A3",
+            "start_seconds": 29.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 58.0,
+            "note": "C4",
+            "start_seconds": 29.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 60.0,
+            "note": "C2",
+            "start_seconds": 30.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 60.0,
+            "note": "C4",
+            "start_seconds": 30.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 60.0,
+            "note": "E3",
+            "start_seconds": 30.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 60.0,
+            "note": "G3",
+            "start_seconds": 30.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 64.0,
+            "note": "G2",
+            "start_seconds": 32.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 65.0,
+            "note": "G2",
+            "start_seconds": 32.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 64.0,
+            "note": "G3",
+            "start_seconds": 32.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 64.0,
+            "note": "B3",
+            "start_seconds": 32.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 64.0,
+            "note": "D4",
+            "start_seconds": 32.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 66.0,
+            "note": "G2",
+            "start_seconds": 33.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 66.0,
+            "note": "G3",
+            "start_seconds": 33.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 66.0,
+            "note": "B3",
+            "start_seconds": 33.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 66.0,
+            "note": "D4",
+            "start_seconds": 33.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 70.0,
+            "note": "C2",
+            "start_seconds": 35.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 71.0,
+            "note": "C2",
+            "start_seconds": 35.54,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 70.0,
+            "note": "C4",
+            "start_seconds": 35.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 70.0,
+            "note": "E3",
+            "start_seconds": 35.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 70.0,
+            "note": "G3",
+            "start_seconds": 35.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "bass",
+            "source": "smygaren",
+            "beat": 72.0,
+            "note": "C2",
+            "start_seconds": 36.04,
+            "length_seconds": 0.36,
+            "gain": 0.6272000000000001,
+            "pan": 0
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 72.0,
+            "note": "C4",
+            "start_seconds": 36.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": -0.45
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 72.0,
+            "note": "E3",
+            "start_seconds": 36.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.35
+          },
+          {
+            "role": "chords",
+            "source": "ankan",
+            "beat": 72.0,
+            "note": "G3",
+            "start_seconds": 36.04,
+            "length_seconds": 0.23,
+            "gain": 0.30240000000000006,
+            "pan": 0.15
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 0,
+            "note": null,
+            "start_seconds": 0.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 0.5,
+            "note": null,
+            "start_seconds": 0.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 0.75,
+            "note": null,
+            "start_seconds": 0.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 1,
+            "note": null,
+            "start_seconds": 0.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 1.5,
+            "note": null,
+            "start_seconds": 0.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 1.75,
+            "note": null,
+            "start_seconds": 0.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 2,
+            "note": null,
+            "start_seconds": 1.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 2.5,
+            "note": null,
+            "start_seconds": 1.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 2.75,
+            "note": null,
+            "start_seconds": 1.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 3,
+            "note": null,
+            "start_seconds": 1.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 3.5,
+            "note": null,
+            "start_seconds": 1.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 3.75,
+            "note": null,
+            "start_seconds": 1.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 4,
+            "note": null,
+            "start_seconds": 2.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 4.5,
+            "note": null,
+            "start_seconds": 2.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 4.75,
+            "note": null,
+            "start_seconds": 2.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 5,
+            "note": null,
+            "start_seconds": 2.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 5.5,
+            "note": null,
+            "start_seconds": 2.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 5.75,
+            "note": null,
+            "start_seconds": 2.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 6,
+            "note": null,
+            "start_seconds": 3.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 6.5,
+            "note": null,
+            "start_seconds": 3.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 6.75,
+            "note": null,
+            "start_seconds": 3.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 7,
+            "note": null,
+            "start_seconds": 3.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 7.5,
+            "note": null,
+            "start_seconds": 3.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 7.75,
+            "note": null,
+            "start_seconds": 3.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 8,
+            "note": null,
+            "start_seconds": 4.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 8.5,
+            "note": null,
+            "start_seconds": 4.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 8.75,
+            "note": null,
+            "start_seconds": 4.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 9,
+            "note": null,
+            "start_seconds": 4.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 9.5,
+            "note": null,
+            "start_seconds": 4.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 9.75,
+            "note": null,
+            "start_seconds": 4.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 10,
+            "note": null,
+            "start_seconds": 5.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 10.5,
+            "note": null,
+            "start_seconds": 5.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 10.75,
+            "note": null,
+            "start_seconds": 5.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march-reply",
+            "source": "kanonen",
+            "beat": 11,
+            "note": null,
+            "start_seconds": 5.54,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "blota",
+            "beat": 12,
+            "note": null,
+            "start_seconds": 6.04,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "snabbisen",
+            "beat": 13,
+            "note": null,
+            "start_seconds": 6.54,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 14,
+            "note": null,
+            "start_seconds": 7.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 14.5,
+            "note": null,
+            "start_seconds": 7.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 14.75,
+            "note": null,
+            "start_seconds": 7.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 15,
+            "note": null,
+            "start_seconds": 7.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 15.5,
+            "note": null,
+            "start_seconds": 7.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 15.75,
+            "note": null,
+            "start_seconds": 7.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 16,
+            "note": null,
+            "start_seconds": 8.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 16.5,
+            "note": null,
+            "start_seconds": 8.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 16.75,
+            "note": null,
+            "start_seconds": 8.414989,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march-reply",
+            "source": "kanonen",
+            "beat": 17,
+            "note": null,
+            "start_seconds": 8.54,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "blota",
+            "beat": 18,
+            "note": null,
+            "start_seconds": 9.04,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "snabbisen",
+            "beat": 19,
+            "note": null,
+            "start_seconds": 9.54,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 20,
+            "note": null,
+            "start_seconds": 10.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 20.5,
+            "note": null,
+            "start_seconds": 10.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 20.75,
+            "note": null,
+            "start_seconds": 10.414989,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 21,
+            "note": null,
+            "start_seconds": 10.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 21.5,
+            "note": null,
+            "start_seconds": 10.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 21.75,
+            "note": null,
+            "start_seconds": 10.914989,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 22,
+            "note": null,
+            "start_seconds": 11.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 22.5,
+            "note": null,
+            "start_seconds": 11.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 22.75,
+            "note": null,
+            "start_seconds": 11.414989,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march-reply",
+            "source": "kanonen",
+            "beat": 23,
+            "note": null,
+            "start_seconds": 11.54,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "blota",
+            "beat": 24,
+            "note": null,
+            "start_seconds": 12.04,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "snabbisen",
+            "beat": 25,
+            "note": null,
+            "start_seconds": 12.54,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 26,
+            "note": null,
+            "start_seconds": 13.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 26.5,
+            "note": null,
+            "start_seconds": 13.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 26.75,
+            "note": null,
+            "start_seconds": 13.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 27,
+            "note": null,
+            "start_seconds": 13.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 27.5,
+            "note": null,
+            "start_seconds": 13.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 27.75,
+            "note": null,
+            "start_seconds": 13.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 28,
+            "note": null,
+            "start_seconds": 14.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 28.5,
+            "note": null,
+            "start_seconds": 14.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 28.75,
+            "note": null,
+            "start_seconds": 14.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 29,
+            "note": null,
+            "start_seconds": 14.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 29.5,
+            "note": null,
+            "start_seconds": 14.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 29.75,
+            "note": null,
+            "start_seconds": 14.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 30,
+            "note": null,
+            "start_seconds": 15.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 30.5,
+            "note": null,
+            "start_seconds": 15.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 30.75,
+            "note": null,
+            "start_seconds": 15.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 31,
+            "note": null,
+            "start_seconds": 15.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 31.5,
+            "note": null,
+            "start_seconds": 15.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 31.75,
+            "note": null,
+            "start_seconds": 15.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 32,
+            "note": null,
+            "start_seconds": 16.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 32.5,
+            "note": null,
+            "start_seconds": 16.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 32.75,
+            "note": null,
+            "start_seconds": 16.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 33,
+            "note": null,
+            "start_seconds": 16.54,
+            "length_seconds": 0.16,
+            "gain": 0.23220000000000002,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 33.5,
+            "note": null,
+            "start_seconds": 16.79,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 33.75,
+            "note": null,
+            "start_seconds": 16.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 34,
+            "note": null,
+            "start_seconds": 17.04,
+            "length_seconds": 0.16,
+            "gain": 0.33540000000000003,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 34.5,
+            "note": null,
+            "start_seconds": 17.29,
+            "length_seconds": 0.055011,
+            "gain": 0.12040000000000001,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 34.75,
+            "note": null,
+            "start_seconds": 17.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.0774,
+            "pan": 0.35
+          },
+          {
+            "role": "march-reply",
+            "source": "kanonen",
+            "beat": 35,
+            "note": null,
+            "start_seconds": 17.54,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "blota",
+            "beat": 36,
+            "note": null,
+            "start_seconds": 18.04,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "snabbisen",
+            "beat": 37,
+            "note": null,
+            "start_seconds": 18.54,
+            "length_seconds": 0.18,
+            "gain": 0.49879999999999997,
+            "pan": 0
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 38,
+            "note": null,
+            "start_seconds": 19.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 38.5,
+            "note": null,
+            "start_seconds": 19.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 38.75,
+            "note": null,
+            "start_seconds": 19.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 39,
+            "note": null,
+            "start_seconds": 19.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 39.5,
+            "note": null,
+            "start_seconds": 19.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 39.75,
+            "note": null,
+            "start_seconds": 19.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 40,
+            "note": null,
+            "start_seconds": 20.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 40.5,
+            "note": null,
+            "start_seconds": 20.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 40.75,
+            "note": null,
+            "start_seconds": 20.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 41,
+            "note": null,
+            "start_seconds": 20.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 41.5,
+            "note": null,
+            "start_seconds": 20.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 41.75,
+            "note": null,
+            "start_seconds": 20.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 42,
+            "note": null,
+            "start_seconds": 21.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 42.5,
+            "note": null,
+            "start_seconds": 21.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 42.75,
+            "note": null,
+            "start_seconds": 21.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 43,
+            "note": null,
+            "start_seconds": 21.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 43.5,
+            "note": null,
+            "start_seconds": 21.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 43.75,
+            "note": null,
+            "start_seconds": 21.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 44,
+            "note": null,
+            "start_seconds": 22.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 44.5,
+            "note": null,
+            "start_seconds": 22.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 44.75,
+            "note": null,
+            "start_seconds": 22.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 45,
+            "note": null,
+            "start_seconds": 22.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 45.5,
+            "note": null,
+            "start_seconds": 22.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 45.75,
+            "note": null,
+            "start_seconds": 22.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 46,
+            "note": null,
+            "start_seconds": 23.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 46.5,
+            "note": null,
+            "start_seconds": 23.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 46.75,
+            "note": null,
+            "start_seconds": 23.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march-reply",
+            "source": "kanonen",
+            "beat": 47,
+            "note": null,
+            "start_seconds": 23.54,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "blota",
+            "beat": 48,
+            "note": null,
+            "start_seconds": 24.04,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "snabbisen",
+            "beat": 49,
+            "note": null,
+            "start_seconds": 24.54,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 50,
+            "note": null,
+            "start_seconds": 25.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 50.5,
+            "note": null,
+            "start_seconds": 25.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 50.75,
+            "note": null,
+            "start_seconds": 25.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 51,
+            "note": null,
+            "start_seconds": 25.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 51.5,
+            "note": null,
+            "start_seconds": 25.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 51.75,
+            "note": null,
+            "start_seconds": 25.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 52,
+            "note": null,
+            "start_seconds": 26.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 52.5,
+            "note": null,
+            "start_seconds": 26.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 52.75,
+            "note": null,
+            "start_seconds": 26.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 53,
+            "note": null,
+            "start_seconds": 26.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 53.5,
+            "note": null,
+            "start_seconds": 26.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 53.75,
+            "note": null,
+            "start_seconds": 26.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 54,
+            "note": null,
+            "start_seconds": 27.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 54.5,
+            "note": null,
+            "start_seconds": 27.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 54.75,
+            "note": null,
+            "start_seconds": 27.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 55,
+            "note": null,
+            "start_seconds": 27.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 55.5,
+            "note": null,
+            "start_seconds": 27.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 55.75,
+            "note": null,
+            "start_seconds": 27.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 56,
+            "note": null,
+            "start_seconds": 28.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 56.5,
+            "note": null,
+            "start_seconds": 28.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 56.75,
+            "note": null,
+            "start_seconds": 28.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 57,
+            "note": null,
+            "start_seconds": 28.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 57.5,
+            "note": null,
+            "start_seconds": 28.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 57.75,
+            "note": null,
+            "start_seconds": 28.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 58,
+            "note": null,
+            "start_seconds": 29.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 58.5,
+            "note": null,
+            "start_seconds": 29.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 58.75,
+            "note": null,
+            "start_seconds": 29.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 59,
+            "note": null,
+            "start_seconds": 29.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 59.5,
+            "note": null,
+            "start_seconds": 29.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 59.75,
+            "note": null,
+            "start_seconds": 29.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 60,
+            "note": null,
+            "start_seconds": 30.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 60.5,
+            "note": null,
+            "start_seconds": 30.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 60.75,
+            "note": null,
+            "start_seconds": 30.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march-reply",
+            "source": "kanonen",
+            "beat": 61,
+            "note": null,
+            "start_seconds": 30.54,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "blota",
+            "beat": 62,
+            "note": null,
+            "start_seconds": 31.04,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "snabbisen",
+            "beat": 63,
+            "note": null,
+            "start_seconds": 31.54,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 64,
+            "note": null,
+            "start_seconds": 32.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 64.5,
+            "note": null,
+            "start_seconds": 32.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 64.75,
+            "note": null,
+            "start_seconds": 32.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 65,
+            "note": null,
+            "start_seconds": 32.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 65.5,
+            "note": null,
+            "start_seconds": 32.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 65.75,
+            "note": null,
+            "start_seconds": 32.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 66,
+            "note": null,
+            "start_seconds": 33.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 66.5,
+            "note": null,
+            "start_seconds": 33.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 66.75,
+            "note": null,
+            "start_seconds": 33.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march-reply",
+            "source": "kanonen",
+            "beat": 67,
+            "note": null,
+            "start_seconds": 33.54,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "blota",
+            "beat": 68,
+            "note": null,
+            "start_seconds": 34.04,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "snabbisen",
+            "beat": 69,
+            "note": null,
+            "start_seconds": 34.54,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 70,
+            "note": null,
+            "start_seconds": 35.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 70.5,
+            "note": null,
+            "start_seconds": 35.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 70.75,
+            "note": null,
+            "start_seconds": 35.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "katastrofen",
+            "beat": 71,
+            "note": null,
+            "start_seconds": 35.54,
+            "length_seconds": 0.16,
+            "gain": 0.30240000000000006,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 71.5,
+            "note": null,
+            "start_seconds": 35.79,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 71.75,
+            "note": null,
+            "start_seconds": 35.915011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march",
+            "source": "kanonen",
+            "beat": 72,
+            "note": null,
+            "start_seconds": 36.04,
+            "length_seconds": 0.16,
+            "gain": 0.4368000000000001,
+            "pan": -0.12
+          },
+          {
+            "role": "roll",
+            "source": "snabbisen",
+            "beat": 72.5,
+            "note": null,
+            "start_seconds": 36.29,
+            "length_seconds": 0.055011,
+            "gain": 0.15680000000000002,
+            "pan": -0.35
+          },
+          {
+            "role": "roll",
+            "source": "blota",
+            "beat": 72.75,
+            "note": null,
+            "start_seconds": 36.415011,
+            "length_seconds": 0.055011,
+            "gain": 0.1008,
+            "pan": 0.35
+          },
+          {
+            "role": "march-reply",
+            "source": "kanonen",
+            "beat": 73,
+            "note": null,
+            "start_seconds": 36.54,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "blota",
+            "beat": 74,
+            "note": null,
+            "start_seconds": 37.04,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "march-reply",
+            "source": "snabbisen",
+            "beat": 75,
+            "note": null,
+            "start_seconds": 37.54,
+            "length_seconds": 0.18,
+            "gain": 0.6496000000000001,
+            "pan": 0
+          },
+          {
+            "role": "fills",
+            "source": "ankan",
+            "beat": 7.25,
+            "note": null,
+            "start_seconds": 3.664989,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": -0.4
+          },
+          {
+            "role": "fills",
+            "source": "snabbisen",
+            "beat": 7.5,
+            "note": null,
+            "start_seconds": 3.79,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": 0.0
+          },
+          {
+            "role": "fills",
+            "source": "blota",
+            "beat": 7.75,
+            "note": null,
+            "start_seconds": 3.915011,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": 0.4
+          },
+          {
+            "role": "riser",
+            "source": "raketen",
+            "beat": 6.9,
+            "note": null,
+            "start_seconds": 3.49,
+            "length_seconds": 0.28,
+            "gain": 0.1118,
+            "pan": 0.45
+          },
+          {
+            "role": "fills",
+            "source": "ankan",
+            "beat": 15.25,
+            "note": null,
+            "start_seconds": 7.664989,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": -0.4
+          },
+          {
+            "role": "fills",
+            "source": "snabbisen",
+            "beat": 15.5,
+            "note": null,
+            "start_seconds": 7.79,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": 0.0
+          },
+          {
+            "role": "fills",
+            "source": "blota",
+            "beat": 15.75,
+            "note": null,
+            "start_seconds": 7.915011,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": 0.4
+          },
+          {
+            "role": "riser",
+            "source": "raketen",
+            "beat": 14.9,
+            "note": null,
+            "start_seconds": 7.49,
+            "length_seconds": 0.28,
+            "gain": 0.1118,
+            "pan": 0.45
+          },
+          {
+            "role": "fills",
+            "source": "ankan",
+            "beat": 23.25,
+            "note": null,
+            "start_seconds": 11.664989,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": -0.4
+          },
+          {
+            "role": "fills",
+            "source": "snabbisen",
+            "beat": 23.5,
+            "note": null,
+            "start_seconds": 11.79,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": 0.0
+          },
+          {
+            "role": "fills",
+            "source": "blota",
+            "beat": 23.75,
+            "note": null,
+            "start_seconds": 11.915011,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": 0.4
+          },
+          {
+            "role": "riser",
+            "source": "raketen",
+            "beat": 22.9,
+            "note": null,
+            "start_seconds": 11.49,
+            "length_seconds": 0.28,
+            "gain": 0.1118,
+            "pan": 0.45
+          },
+          {
+            "role": "fills",
+            "source": "ankan",
+            "beat": 31.25,
+            "note": null,
+            "start_seconds": 15.664989,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": -0.4
+          },
+          {
+            "role": "fills",
+            "source": "snabbisen",
+            "beat": 31.5,
+            "note": null,
+            "start_seconds": 15.79,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": 0.0
+          },
+          {
+            "role": "fills",
+            "source": "blota",
+            "beat": 31.75,
+            "note": null,
+            "start_seconds": 15.915011,
+            "length_seconds": 0.09,
+            "gain": 0.2064,
+            "pan": 0.4
+          },
+          {
+            "role": "riser",
+            "source": "raketen",
+            "beat": 30.9,
+            "note": null,
+            "start_seconds": 15.49,
+            "length_seconds": 0.28,
+            "gain": 0.1118,
+            "pan": 0.45
+          },
+          {
+            "role": "fills",
+            "source": "ankan",
+            "beat": 39.25,
+            "note": null,
+            "start_seconds": 19.664989,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": -0.4
+          },
+          {
+            "role": "fills",
+            "source": "snabbisen",
+            "beat": 39.5,
+            "note": null,
+            "start_seconds": 19.79,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": 0.0
+          },
+          {
+            "role": "fills",
+            "source": "blota",
+            "beat": 39.75,
+            "note": null,
+            "start_seconds": 19.915011,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": 0.4
+          },
+          {
+            "role": "riser",
+            "source": "raketen",
+            "beat": 38.9,
+            "note": null,
+            "start_seconds": 19.49,
+            "length_seconds": 0.28,
+            "gain": 0.1456,
+            "pan": 0.45
+          },
+          {
+            "role": "fills",
+            "source": "ankan",
+            "beat": 47.25,
+            "note": null,
+            "start_seconds": 23.664989,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": -0.4
+          },
+          {
+            "role": "fills",
+            "source": "snabbisen",
+            "beat": 47.5,
+            "note": null,
+            "start_seconds": 23.79,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": 0.0
+          },
+          {
+            "role": "fills",
+            "source": "blota",
+            "beat": 47.75,
+            "note": null,
+            "start_seconds": 23.915011,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": 0.4
+          },
+          {
+            "role": "riser",
+            "source": "raketen",
+            "beat": 46.9,
+            "note": null,
+            "start_seconds": 23.49,
+            "length_seconds": 0.28,
+            "gain": 0.1456,
+            "pan": 0.45
+          },
+          {
+            "role": "fills",
+            "source": "ankan",
+            "beat": 55.25,
+            "note": null,
+            "start_seconds": 27.664989,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": -0.4
+          },
+          {
+            "role": "fills",
+            "source": "snabbisen",
+            "beat": 55.5,
+            "note": null,
+            "start_seconds": 27.79,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": 0.0
+          },
+          {
+            "role": "fills",
+            "source": "blota",
+            "beat": 55.75,
+            "note": null,
+            "start_seconds": 27.915011,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": 0.4
+          },
+          {
+            "role": "riser",
+            "source": "raketen",
+            "beat": 54.9,
+            "note": null,
+            "start_seconds": 27.49,
+            "length_seconds": 0.28,
+            "gain": 0.1456,
+            "pan": 0.45
+          },
+          {
+            "role": "fills",
+            "source": "ankan",
+            "beat": 63.25,
+            "note": null,
+            "start_seconds": 31.664989,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": -0.4
+          },
+          {
+            "role": "fills",
+            "source": "snabbisen",
+            "beat": 63.5,
+            "note": null,
+            "start_seconds": 31.79,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": 0.0
+          },
+          {
+            "role": "fills",
+            "source": "blota",
+            "beat": 63.75,
+            "note": null,
+            "start_seconds": 31.915011,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": 0.4
+          },
+          {
+            "role": "riser",
+            "source": "raketen",
+            "beat": 62.9,
+            "note": null,
+            "start_seconds": 31.49,
+            "length_seconds": 0.28,
+            "gain": 0.1456,
+            "pan": 0.45
+          },
+          {
+            "role": "fills",
+            "source": "ankan",
+            "beat": 71.25,
+            "note": null,
+            "start_seconds": 35.664989,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": -0.4
+          },
+          {
+            "role": "fills",
+            "source": "snabbisen",
+            "beat": 71.5,
+            "note": null,
+            "start_seconds": 35.79,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": 0.0
+          },
+          {
+            "role": "fills",
+            "source": "blota",
+            "beat": 71.75,
+            "note": null,
+            "start_seconds": 35.915011,
+            "length_seconds": 0.09,
+            "gain": 0.26880000000000004,
+            "pan": 0.4
+          },
+          {
+            "role": "riser",
+            "source": "raketen",
+            "beat": 70.9,
+            "note": null,
+            "start_seconds": 35.49,
+            "length_seconds": 0.28,
+            "gain": 0.1456,
+            "pan": 0.45
+          },
+          {
+            "role": "growl",
+            "source": "vulkanen",
+            "beat": 36,
+            "note": null,
+            "start_seconds": 18.04,
+            "length_seconds": 0.42,
+            "gain": 0.1978,
+            "pan": -0.35
+          },
+          {
+            "role": "finale",
+            "source": "katastrofen",
+            "beat": 75.5,
+            "note": null,
+            "start_seconds": 37.79,
+            "length_seconds": 0.7,
+            "gain": 0.42560000000000003,
+            "pan": 0
+          },
+          {
+            "role": "finale",
+            "source": "raketen",
+            "beat": 75.75,
+            "note": null,
+            "start_seconds": 37.915011,
+            "length_seconds": 0.4,
+            "gain": 0.13440000000000002,
+            "pan": 0.4
+          }
+        ],
+        "no_oscillators": true,
+        "no_original_song_audio": true
+      },
+      "validation": {
+        "duration_seconds": 39.2,
+        "bytes": 628357,
+        "sha256": "f51e752f058ab30674ec42885864052116a1ba11284639b2507ebb5578d67069",
+        "peak": 0.757632,
+        "rms": 0.139169,
+        "clipping_samples": 0,
+        "audible_recorded_attacks": 52,
+        "minimum_attack_rms": 0.102809,
+        "recorded_source_count": 9,
+        "sources_used": [
+          "ankan",
+          "blota",
+          "kanonen",
+          "katastrofen",
+          "raketen",
+          "smygaren",
+          "snabbisen",
+          "trumpeten",
+          "vulkanen"
+        ],
+        "layer_rms": {
+          "lead": 0.119384,
+          "lead-attacks": 0.005265,
+          "low-brass": 0.033748,
+          "bass": 0.058984,
+          "chords": 0.01472,
+          "march": 0.016378,
+          "roll": 0.004958,
+          "march-reply": 0.021151,
+          "fills": 0.006373,
+          "riser": 0.003495,
+          "growl": 0.002368,
+          "finale": 0.006603
+        },
+        "event_count": 508,
+        "channels": 2,
+        "bitrate_kbps": 128
+      }
     }
   ],
   "orchestra_format": {

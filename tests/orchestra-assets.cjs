@@ -36,8 +36,8 @@ const retainedMetadataHashes = {
   "seven-nation-army": "fdbf594b3eba334c7346ce4a30fad63808057541d2395420b859211e0859914f",
   "through-the-fire-and-flames": "dca9e35e11c55197a387d815fdbdfab3b7d6db3671b5a530e8996858b6ed3f0d"
 };
-const expectedIds = ['greta-gris', 'bjornen-sover', 'baby-shark', 'en-livstid-i-krig', 'bromance', 'sommartider', 'sandstorm', 'ring-of-fire', 'the-final-countdown', 'imperial-march', 'seven-nation-army', 'through-the-fire-and-flames'];
-assert.deepEqual(metadata.songs.map(song => song.id), expectedIds, 'all twelve arrangements stay in the approved order');
+const expectedIds = ['greta-gris', 'bjornen-sover', 'baby-shark', 'en-livstid-i-krig', 'bromance', 'sommartider', 'sandstorm', 'ring-of-fire', 'the-final-countdown', 'imperial-march', 'seven-nation-army', 'through-the-fire-and-flames', 'erika'];
+assert.deepEqual(metadata.songs.map(song => song.id), expectedIds, 'all thirteen arrangements stay in the approved order');
 
 function maximumSimultaneousRoles(events) {
   const edges = events.flatMap(event => [

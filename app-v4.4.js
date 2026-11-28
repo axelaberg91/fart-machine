@@ -1,6 +1,6 @@
 'use strict';
 (() => {
-  const VERSION = '5.3.2';
+  const VERSION = '5.4.0';
   const preview = document.body.dataset.preview === 'true' || new URL(location.href).searchParams.get('preview') === '1';
   const sounds = [
     ['smygaren', '\u{1f4a8}', 'Smygaren', '01'],
@@ -25,7 +25,8 @@
     ['the-final-countdown', 'The Final Fartdown', 'Europrutt'],
     ['imperial-march', 'The Imperial Fart', 'John Windliams'],
     ['seven-nation-army', 'Seven Nation Farty', 'The Brown Stripes'],
-    ['through-the-fire-and-flames', 'Through the Fire and Farts', 'DragonFjärt']
+    ['through-the-fire-and-flames', 'Through the Fire and Farts', 'DragonFjärt'],
+    ['erika', 'Erika', 'Herms Niel']
   ].map(([id, name, caption]) => ({id, name, caption, song: true, url: './audio/songs/' + id + '.mp3'}));
   const recordings = [...sounds, ...songs];
   const grid = document.getElementById('grid');

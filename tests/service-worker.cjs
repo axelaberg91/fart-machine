@@ -7,7 +7,7 @@ const { createHash } = require('node:crypto');
 const path = require('node:path');
 const vm = require('node:vm');
 const root = path.resolve(__dirname, '..');
-const expectedSongIds = ['greta-gris', 'bjornen-sover', 'baby-shark', 'en-livstid-i-krig', 'bromance', 'sommartider', 'sandstorm', 'ring-of-fire', 'the-final-countdown', 'imperial-march', 'seven-nation-army', 'through-the-fire-and-flames'];
+const expectedSongIds = ['greta-gris', 'bjornen-sover', 'baby-shark', 'en-livstid-i-krig', 'bromance', 'sommartider', 'sandstorm', 'ring-of-fire', 'the-final-countdown', 'imperial-march', 'seven-nation-army', 'through-the-fire-and-flames', 'erika'];
 const retainedSongHashes = {
   "bjornen-sover": "71ddd2a61bfaa4c7540985e36df5af0ac54520b05c0beb32349f381243386ccc",
   "baby-shark": "6bd468de64856a28d610a8bef73c537cb8926ee729fd3cf55262ffb75a6682bc",
@@ -26,17 +26,17 @@ new vm.Script(code, { filename: 'sw.js' }).runInContext(context);
 const rangeResponse = vm.runInContext('audioRange', context);
 const assets = Array.from(vm.runInContext('ASSETS', context));
 const version = vm.runInContext('VERSION', context);
-assert.equal(version, '5.3.2');
+assert.equal(version, '5.4.0');
 assert.ok(assets.includes('./app-v4.4.js'));
 assert.ok(assets.includes('./song-icons.svg'), 'the song illustrations are available offline');
 assert.deepEqual(assets.filter(asset => asset.startsWith('./audio/songs/')).sort(), expectedSongIds.map(id => './audio/songs/' + id + '.mp3').sort());
 assert.equal(assets.filter(asset => /^\.\/audio\/[^/]+\.mp3$/.test(asset)).length, 9);
 assert.equal(new Set(assets).size, assets.length);
-assert.equal(assets.length, 37);
+assert.equal(assets.length, 38);
 new vm.Script(fs.readFileSync(path.join(root, 'app-v4.4.js'), 'utf8'), { filename: 'app-v4.4.js' });
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 assert.match(html, /app-v4\.4\.js/);
-assert.match(html, /Version 5\.3\.2/);
+assert.match(html, /Version 5\.4\.0/);
 
 async function main() {
   const source = Uint8Array.from({ length: 256 }, (_, index) => index);
@@ -67,7 +67,7 @@ async function main() {
     assert.deepEqual(new Uint8Array(await response.arrayBuffer()), source);
   }
   const missing = assets.filter(asset => asset !== './' && !fs.existsSync(path.join(root, asset)));
-  console.log('PASS app/service-worker syntax, version references, complete twenty-one-recording manifest, byte ranges, suffix ranges, and invalid ranges.');
+  console.log('PASS app/service-worker syntax, version references, complete twenty-two-recording manifest, byte ranges, suffix ranges, and invalid ranges.');
   if (missing.length) console.log('Manifest files still pending: ' + missing.join(', '));
   else console.log('PASS all manifest assets exist.');
   if (process.argv.includes('--require-assets')) assert.deepEqual(missing, [], 'every offline asset must be present');
@@ -84,7 +84,7 @@ async function main() {
       assert.equal(hash, song.validation.sha256, song.id + ' output hash');
       if (retainedSongHashes[song.id]) assert.equal(hash, retainedSongHashes[song.id], song.id + ' must retain the previous approved recording');
     }
-    console.log('PASS all twelve song payloads match their metadata byte counts and SHA-256 hashes.');
+    console.log('PASS all thirteen song payloads match their metadata byte counts and SHA-256 hashes.');
     console.log('PASS the ten other approved recordings are byte-for-byte unchanged.');
   }
 }

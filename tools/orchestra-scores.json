@@ -7239,5 +7239,582 @@
         ]
       }
     ]
+  },
+  {
+    "id": "erika",
+    "title": "Erika",
+    "artist": "Herms Niel",
+    "composer": "Herms Niel",
+    "bpm": 120,
+    "meter": "2/4",
+    "bars": 38,
+    "total_beats": 76,
+    "key": "C major",
+    "style": "march",
+    "melody": [
+      {
+        "beat": 0,
+        "note": "E3",
+        "duration": 1.5
+      },
+      {
+        "beat": 1.5,
+        "note": "F3",
+        "duration": 0.5
+      },
+      {
+        "beat": 2,
+        "note": "G3",
+        "duration": 1
+      },
+      {
+        "beat": 3,
+        "note": "G3",
+        "duration": 1
+      },
+      {
+        "beat": 4,
+        "note": "G3",
+        "duration": 1
+      },
+      {
+        "beat": 5,
+        "note": "C4",
+        "duration": 1
+      },
+      {
+        "beat": 6,
+        "note": "C4",
+        "duration": 1
+      },
+      {
+        "beat": 7,
+        "note": "E4",
+        "duration": 1
+      },
+      {
+        "beat": 8,
+        "note": "E4",
+        "duration": 1.5
+      },
+      {
+        "beat": 9.5,
+        "note": "D4",
+        "duration": 0.5
+      },
+      {
+        "beat": 10,
+        "note": "C4",
+        "duration": 1
+      },
+      {
+        "beat": 14,
+        "note": "B3",
+        "duration": 1
+      },
+      {
+        "beat": 15,
+        "note": "C4",
+        "duration": 1
+      },
+      {
+        "beat": 16,
+        "note": "D4",
+        "duration": 1
+      },
+      {
+        "beat": 20,
+        "note": "E4",
+        "duration": 1.5
+      },
+      {
+        "beat": 21.5,
+        "note": "D4",
+        "duration": 0.5
+      },
+      {
+        "beat": 22,
+        "note": "C4",
+        "duration": 1
+      },
+      {
+        "beat": 26,
+        "note": "G3",
+        "duration": 1.5
+      },
+      {
+        "beat": 27.5,
+        "note": "C4",
+        "duration": 0.5
+      },
+      {
+        "beat": 28,
+        "note": "B3",
+        "duration": 1
+      },
+      {
+        "beat": 29,
+        "note": "B3",
+        "duration": 1
+      },
+      {
+        "beat": 30,
+        "note": "B3",
+        "duration": 1
+      },
+      {
+        "beat": 31,
+        "note": "B3",
+        "duration": 1
+      },
+      {
+        "beat": 32,
+        "note": "A3",
+        "duration": 1
+      },
+      {
+        "beat": 33,
+        "note": "B3",
+        "duration": 1
+      },
+      {
+        "beat": 34,
+        "note": "C4",
+        "duration": 1
+      },
+      {
+        "beat": 38,
+        "note": "B3",
+        "duration": 1.5
+      },
+      {
+        "beat": 39.5,
+        "note": "C4",
+        "duration": 0.5
+      },
+      {
+        "beat": 40,
+        "note": "D4",
+        "duration": 1
+      },
+      {
+        "beat": 41,
+        "note": "D4",
+        "duration": 1
+      },
+      {
+        "beat": 42,
+        "note": "D4",
+        "duration": 1
+      },
+      {
+        "beat": 43,
+        "note": "D4",
+        "duration": 1
+      },
+      {
+        "beat": 44,
+        "note": "G4",
+        "duration": 1.5
+      },
+      {
+        "beat": 45.5,
+        "note": "F4",
+        "duration": 0.5
+      },
+      {
+        "beat": 46,
+        "note": "E4",
+        "duration": 1
+      },
+      {
+        "beat": 50,
+        "note": "E3",
+        "duration": 1.5
+      },
+      {
+        "beat": 51.5,
+        "note": "F3",
+        "duration": 0.5
+      },
+      {
+        "beat": 52,
+        "note": "G3",
+        "duration": 1
+      },
+      {
+        "beat": 53,
+        "note": "G3",
+        "duration": 1
+      },
+      {
+        "beat": 54,
+        "note": "G3",
+        "duration": 1
+      },
+      {
+        "beat": 55,
+        "note": "C4",
+        "duration": 1
+      },
+      {
+        "beat": 56,
+        "note": "C4",
+        "duration": 1
+      },
+      {
+        "beat": 57,
+        "note": "E4",
+        "duration": 1
+      },
+      {
+        "beat": 58,
+        "note": "E4",
+        "duration": 1.5
+      },
+      {
+        "beat": 59.5,
+        "note": "D4",
+        "duration": 0.5
+      },
+      {
+        "beat": 60,
+        "note": "C4",
+        "duration": 1
+      },
+      {
+        "beat": 64,
+        "note": "B3",
+        "duration": 1
+      },
+      {
+        "beat": 65,
+        "note": "C4",
+        "duration": 1
+      },
+      {
+        "beat": 66,
+        "note": "D4",
+        "duration": 1
+      },
+      {
+        "beat": 70,
+        "note": "E4",
+        "duration": 1.5
+      },
+      {
+        "beat": 71.5,
+        "note": "D4",
+        "duration": 0.5
+      },
+      {
+        "beat": 72,
+        "note": "C4",
+        "duration": 1
+      }
+    ],
+    "chords": [
+      {
+        "beat": 0,
+        "duration": 2.0,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 2,
+        "duration": 2,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 4,
+        "duration": 2,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 6,
+        "duration": 2,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 8,
+        "duration": 2.0,
+        "notes": [
+          "F3",
+          "A3",
+          "C4"
+        ]
+      },
+      {
+        "beat": 10,
+        "duration": 1,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 14,
+        "duration": 2,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 16,
+        "duration": 1,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 20,
+        "duration": 2.0,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 22,
+        "duration": 1,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 26,
+        "duration": 2.0,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 28,
+        "duration": 2,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 30,
+        "duration": 2,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 32,
+        "duration": 2,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 34,
+        "duration": 1,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 38,
+        "duration": 2.0,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 40,
+        "duration": 2,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 42,
+        "duration": 2,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 44,
+        "duration": 2.0,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 46,
+        "duration": 1,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 50,
+        "duration": 2.0,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 52,
+        "duration": 2,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 54,
+        "duration": 2,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 56,
+        "duration": 2,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 58,
+        "duration": 2.0,
+        "notes": [
+          "F3",
+          "A3",
+          "C4"
+        ]
+      },
+      {
+        "beat": 60,
+        "duration": 1,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 64,
+        "duration": 2,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 66,
+        "duration": 1,
+        "notes": [
+          "G3",
+          "B3",
+          "D4"
+        ]
+      },
+      {
+        "beat": 70,
+        "duration": 2.0,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      },
+      {
+        "beat": 72,
+        "duration": 1,
+        "notes": [
+          "C3",
+          "E3",
+          "G3"
+        ]
+      }
+    ],
+    "rhythmic_replies": [
+      11,
+      12,
+      13,
+      17,
+      18,
+      19,
+      23,
+      24,
+      25,
+      35,
+      36,
+      37,
+      47,
+      48,
+      49,
+      61,
+      62,
+      63,
+      67,
+      68,
+      69,
+      73,
+      74,
+      75
+    ],
+    "source_notes": "Main strain, contrasting middle section and return, transposed from the reference score in G major to C major. The written three-beat replies use three short recorded fart hits. Tempo and accompaniment are arrangement choices.",
+    "references": [
+      "https://en.wikipedia.org/wiki/Erika_(song)#Music"
+    ],
+    "composition_rights": "Music by Herms Niel (died 1954). Public domain in Sweden and other life-plus-70 jurisdictions. CC0 applies to the source fart recordings."
   }
 ]
